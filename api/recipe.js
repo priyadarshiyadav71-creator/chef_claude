@@ -25,7 +25,7 @@ export default async function handler(req, res) {
     const response = await groq.chat.completions.create({
       model: "openai/gpt-oss-20b",
       messages: [
-        { role: "system", content: SYSTEM_PROMPT },
+        { role:"system", content: SYSTEM_PROMPT },
         {
           role: "user",
           content: `I have ${ingredientString}. Please give me a recipe you'd recommend I make!`,
