@@ -5,15 +5,13 @@
 Chef Claude is a React app that helps you find a recipe using ingredients already in your kitchen. Add ingredients to your list, then ask the AI chef for a recipe idea.
 
 <p align="center">
-  <a href="" target="_blank">
-    <img alt="Open the live demo" src="https://img.shields.io/badge/Live%20Demo-Add%20your%20URL-10b981?style=for-the-badge" />
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
+    <img alt="Open the live demo" src="https://img.shields.io/badge/Live%20Demo-20g?style=for-the-badge" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY" target="_blank">
+  <a href="https://github.com/priyadarshiyadav71-creator/chef_claude" target="_blank">
     <img alt="View the GitHub repository" src="https://img.shields.io/badge/GitHub-View%20repository-111827?style=for-the-badge&logo=github" />
   </a>
 </p>
-
-> **Personalize these links:** Replace `YOUR_USERNAME`, `YOUR_REPOSITORY`, and `YOUR_LIVE_DEMO_URL` with your GitHub details and deployed app URL.
 
 ## Contents
 
