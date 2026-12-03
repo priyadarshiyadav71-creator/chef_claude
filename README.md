@@ -110,6 +110,6 @@ VITE_GROQ_API_KEY=your_groq_api_key
 
 ## Connect
 
-- **GitHub profile:** [Add your GitHub profile](https://github.com/priyadarshiyadav71-creator)
+- **GitHub profile:** [priyadarshiyadav71-creator](https://github.com/priyadarshiyadav71-creator)
 - **Project repository:** [Chef Claude on GitHub](https://github.com/priyadarshiyadav71-creator/chef_claude)
 - **Live app:** [Open Chef Claude](https://chefclaude-mocha.vercel.app/)
