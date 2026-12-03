@@ -1,7 +1,6 @@
 import React from "react";
 import ClaudeListOfIngredients from "./ClaudeListOfIngredients.jsx";
 import ClaudeRecipe from "./ClaudeRecipe.jsx";
-import { getRecipeFromMistral } from "./ai.js";
 
 export default function Main() {
   const [ingredients, setIngredients] = React.useState([]);
