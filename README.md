@@ -29,7 +29,7 @@ Chef Claude is a React app that helps you find a recipe using ingredients alread
 Click a preview image to open it. Replace the placeholder image URLs with screenshots of your app when you have them.
 
 <p align="center">
-  <a href="https://placehold.co/1200x750/f4f7f3/1f2937?text=Chef+Claude+%E2%80%94+Ingredient+List" target="_blank">
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
    <img width="1302" height="902" alt="ingredients-list" src="https://github.com/user-attachments/assets/9a13bb21-2172-43db-9a0c-ee2bbd994ce9" />
 
   </a>
@@ -37,7 +37,7 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 <p align="center"><em>Ingredient list</em></p>
 
 <p align="center">
-  <a href="https://placehold.co/1200x750/ecfdf5/065f46?text=Chef+Claude+%E2%80%94+Generated+Recipe" target="_blank">
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
     <img width="1231" height="847" alt="generated-recipe" src="https://github.com/user-attachments/assets/d71e6016-7113-4afa-b334-47fd8927986d" />
 
   </a>
