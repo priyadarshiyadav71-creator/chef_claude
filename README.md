@@ -5,7 +5,7 @@
 Chef Claude is a React app that helps you find a recipe using ingredients already in your kitchen. Add ingredients to your list, then ask the AI chef for a recipe idea.
 
 <p align="center">
-  <a href="https://YOUR_LIVE_DEMO_URL" target="_blank">
+  <a href="" target="_blank">
     <img alt="Open the live demo" src="https://img.shields.io/badge/Live%20Demo-Add%20your%20URL-10b981?style=for-the-badge" />
   </a>
   <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY" target="_blank">
@@ -32,17 +32,19 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 
 <p align="center">
   <a href="https://placehold.co/1200x750/f4f7f3/1f2937?text=Chef+Claude+%E2%80%94+Ingredient+List" target="_blank">
-    <img src="https://placehold.co/900x560/f4f7f3/1f2937?text=Add+your+Chef+Claude+screenshot" alt="Placeholder for the Chef Claude ingredient-list screenshot" width="72%" />
+   <img width="1302" height="902" alt="ingredients-list" src="https://github.com/user-attachments/assets/9a13bb21-2172-43db-9a0c-ee2bbd994ce9" />
+
   </a>
 </p>
-<p align="center"><em>Ingredient list — replace this placeholder with a screenshot.</em></p>
+<p align="center"><em>Ingredient list</em></p>
 
 <p align="center">
   <a href="https://placehold.co/1200x750/ecfdf5/065f46?text=Chef+Claude+%E2%80%94+Generated+Recipe" target="_blank">
-    <img src="https://placehold.co/900x560/ecfdf5/065f46?text=Add+your+generated+recipe+screenshot" alt="Placeholder for a generated recipe screenshot" width="72%" />
+    <img width="1231" height="847" alt="generated-recipe" src="https://github.com/user-attachments/assets/d71e6016-7113-4afa-b334-47fd8927986d" />
+
   </a>
 </p>
-<p align="center"><em>Generated recipe — replace this placeholder with a screenshot.</em></p>
+<p align="center"><em>Generated recipe</em></p>
 
 ## Features
 
