@@ -26,7 +26,7 @@ Chef Claude is a React app that helps you find a recipe using ingredients alread
 
 ## Preview
 
-Click a preview image to open it. Replace the placeholder image URLs with screenshots of your app when you have them.
+Click a preview image to open it.
 
 <p align="center">
   <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
@@ -82,15 +82,7 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 
 5. Open the local URL printed by Vite.
 
-## AI configuration
-
-The current recipe integration reads `VITE_GROQ_API_KEY`. For local experimentation, add it to a local environment file supported by Vite, for example `.env.local`:
-
-```env
-VITE_GROQ_API_KEY=your_groq_api_key
-```
-
-**Security note:** Vite exposes `VITE_` variables in the browser bundle. Do not use this client-side configuration with a private production API key or commit a real key. For a public deployment, route AI requests through a backend that keeps the key on the server.
+## Here I have to add AI configration
 
 ## Available scripts
 
@@ -105,8 +97,6 @@ VITE_GROQ_API_KEY=your_groq_api_key
 
 - [ ] Add ingredient removal and editing.
 - [ ] Save favorite recipes.
-- [ ] Deploy the app and add the live URL above.
-- [ ] Replace the preview placeholders with real screenshots.
 
 ## Connect
 
