@@ -5,15 +5,13 @@
 Chef Claude is a React app that helps you find a recipe using ingredients already in your kitchen. Add ingredients to your list, then ask the AI chef for a recipe idea.
 
 <p align="center">
-  <a href="https://YOUR_LIVE_DEMO_URL" target="_blank">
-    <img alt="Open the live demo" src="https://img.shields.io/badge/Live%20Demo-Add%20your%20URL-10b981?style=for-the-badge" />
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
+    <img alt="Open the live demo" src="https://img.shields.io/badge/Live%20Demo-20g?style=for-the-badge" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY" target="_blank">
+  <a href="https://github.com/priyadarshiyadav71-creator/chef_claude" target="_blank">
     <img alt="View the GitHub repository" src="https://img.shields.io/badge/GitHub-View%20repository-111827?style=for-the-badge&logo=github" />
   </a>
 </p>
-
-> **Personalize these links:** Replace `YOUR_USERNAME`, `YOUR_REPOSITORY`, and `YOUR_LIVE_DEMO_URL` with your GitHub details and deployed app URL.
 
 ## Contents
 
@@ -28,21 +26,23 @@ Chef Claude is a React app that helps you find a recipe using ingredients alread
 
 ## Preview
 
-Click a preview image to open it. Replace the placeholder image URLs with screenshots of your app when you have them.
+Click a preview image to open it.
 
 <p align="center">
-  <a href="https://placehold.co/1200x750/f4f7f3/1f2937?text=Chef+Claude+%E2%80%94+Ingredient+List" target="_blank">
-    <img src="https://placehold.co/900x560/f4f7f3/1f2937?text=Add+your+Chef+Claude+screenshot" alt="Placeholder for the Chef Claude ingredient-list screenshot" width="72%" />
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
+   <img width="1302" height="902" alt="ingredients-list" src="https://github.com/user-attachments/assets/9a13bb21-2172-43db-9a0c-ee2bbd994ce9" />
+
   </a>
 </p>
-<p align="center"><em>Ingredient list — replace this placeholder with a screenshot.</em></p>
+<p align="center"><em>Ingredient list</em></p>
 
 <p align="center">
-  <a href="https://placehold.co/1200x750/ecfdf5/065f46?text=Chef+Claude+%E2%80%94+Generated+Recipe" target="_blank">
-    <img src="https://placehold.co/900x560/ecfdf5/065f46?text=Add+your+generated+recipe+screenshot" alt="Placeholder for a generated recipe screenshot" width="72%" />
+  <a href="https://chefclaude-mocha.vercel.app/" target="_blank">
+    <img width="1231" height="847" alt="generated-recipe" src="https://github.com/user-attachments/assets/d71e6016-7113-4afa-b334-47fd8927986d" />
+
   </a>
 </p>
-<p align="center"><em>Generated recipe — replace this placeholder with a screenshot.</em></p>
+<p align="center"><em>Generated recipe</em></p>
 
 ## Features
 
@@ -63,7 +63,7 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git clone https://github.com/priyadarshiyadav71-creator/chef_claude
    cd YOUR_REPOSITORY
    ```
 
@@ -82,15 +82,7 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 
 5. Open the local URL printed by Vite.
 
-## AI configuration
-
-The current recipe integration reads `VITE_GROQ_API_KEY`. For local experimentation, add it to a local environment file supported by Vite, for example `.env.local`:
-
-```env
-VITE_GROQ_API_KEY=your_groq_api_key
-```
-
-**Security note:** Vite exposes `VITE_` variables in the browser bundle. Do not use this client-side configuration with a private production API key or commit a real key. For a public deployment, route AI requests through a backend that keeps the key on the server.
+## Here I have to add AI configration
 
 ## Available scripts
 
@@ -105,11 +97,9 @@ VITE_GROQ_API_KEY=your_groq_api_key
 
 - [ ] Add ingredient removal and editing.
 - [ ] Save favorite recipes.
-- [ ] Deploy the app and add the live URL above.
-- [ ] Replace the preview placeholders with real screenshots.
 
 ## Connect
 
-- **GitHub profile:** [Add your GitHub profile](https://github.com/YOUR_USERNAME)
-- **Project repository:** [Chef Claude on GitHub](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
-- **Live app:** [Open Chef Claude](https://YOUR_LIVE_DEMO_URL)
+- **GitHub profile:** [priyadarshiyadav71-creator](https://github.com/priyadarshiyadav71-creator)
+- **Project repository:** [Chef Claude on GitHub](https://github.com/priyadarshiyadav71-creator/chef_claude)
+- **Live app:** [Open Chef Claude](https://chefclaude-mocha.vercel.app/)
