@@ -63,7 +63,7 @@ Click a preview image to open it. Replace the placeholder image URLs with screen
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git clone https://github.com/priyadarshiyadav71-creator/chef_claude
    cd YOUR_REPOSITORY
    ```
 
@@ -110,6 +110,6 @@ VITE_GROQ_API_KEY=your_groq_api_key
 
 ## Connect
 
-- **GitHub profile:** [Add your GitHub profile](https://github.com/YOUR_USERNAME)
-- **Project repository:** [Chef Claude on GitHub](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
-- **Live app:** [Open Chef Claude](https://YOUR_LIVE_DEMO_URL)
+- **GitHub profile:** [Add your GitHub profile](https://github.com/priyadarshiyadav71-creator)
+- **Project repository:** [Chef Claude on GitHub](https://github.com/priyadarshiyadav71-creator/chef_claude)
+- **Live app:** [Open Chef Claude](https://chefclaude-mocha.vercel.app/)
