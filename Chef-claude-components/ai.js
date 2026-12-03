@@ -1,4 +1,4 @@
-export async function getRecipeFromMistral(ingredientsArr) {
+export async function getRecipe(ingredientsArr) {
   try {
     const response = await fetch("/api/recipe", {
       method: "POST",
